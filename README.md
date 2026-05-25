@@ -5,5 +5,5 @@
 - `index.html` - веб-страница с фамилией студента
 - `lab4-service.service` - systemd unit файл
 - `lab4-healthcheck.sh` - скрипт проверки здоровья сервиса
-- `inventory.ini` - Ansible инвентарь 
+- `inventory.example.ini` - Ansible инвентарь 
 - `site.yml` - Ansible playbook для развёртывания
